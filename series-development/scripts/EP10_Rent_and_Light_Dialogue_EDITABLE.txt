@@ -1,0 +1,217 @@
+GRAND-CHUKUCHUKU - EPISODE 10 - "RENT AND LIGHT"
+=== FINAL CUT, AS RECORDED AND DELIVERED (2 Dec 2026) ===
+This section is the locked episode. The first draft below it is kept for reference only; where they differ, this section wins.
+Runtime 1:52: YouTube 16:9 (French burned in, English .srt) and TikTok 9:16 (French burned in).
+All shots 3D. Voices: the author's recordings. Lip-sync: OpenArt Kling, on the speaker's face only.
+Character lock: EP10_Edit/pipeline/CHARACTER_LOCK_EP10.md (Gideon = afro + camera; Zino = short curls + fade + satchel).
+Changes from the draft: no SONEL power-cut plot, no cane, no tenants. Ma does not send Zino for water (she asked in Ep 9);
+she scolds him in the house. The landlord speaks on camera. Gideon's ask happens at school, not in the compound.
+
+  TIME  SHOT   PICTURE / DIALOGUE (English | French)
+0:00.0  S01    Aerial over dark Fiango at dusk (landlord voice-over).
+               LANDLORD: Madam Teacher said she had a meeting after work. | Madame l'Institutrice a dit qu'elle avait une réunion après le travail.
+               LANDLORD: It's already seven o'clock. | Il est déjà sept heures.
+0:04.0  S02    Landlord at his table with notebook and keys, hurricane lantern (lip-synced).
+               LANDLORD: I hope I get my little money this time. | J'espère que j'aurai mon petit argent cette fois.
+0:11.4  V03    Zino runs in through the gate, sees the empty buckets; Ma in the lit doorway.
+0:16.9  V06    Zino carries the full buckets carefully to the door (no spill, no lantern outside).
+0:20.4  LS07   Ma at her table scolds him (lip-synced).
+               MA: I came home late and tired, | Je rentre tard et fatiguée,
+               MA: and there isn't even a drop of water in the house. | et il n'y a même pas une goutte d'eau dans la maison.
+0:27.6  S08    Zino listening by the lantern.
+               MA: You left the bucket and went to play until night. | Tu as laissé le seau et tu es allé jouer jusqu'à la nuit.
+0:31.9  LS09   Landlord at the door with his lantern (lip-synced).
+               LANDLORD: Good evening, Madam. | Bonsoir, Madame.
+               LANDLORD: I've come to collect that little thing. | Je viens chercher la petite affaire.
+0:35.1  V10    Ma empties her bag on the table.
+0:38.1  LS11   Ma hands over the money at the door (lip-synced).
+               MA: Yes, Landlord, your money is here. | Oui, propriétaire, votre argent est là.
+0:41.5  S12    Zino on the step, three coins in his open palm, closes his hand.
+0:45.5  S13    Landlord counts the money.
+0:49.5  S14    Landlord thanks her and leaves (lip-synced).
+               LANDLORD: Thank you, Madam, and have a good night. | Merci, Madame, et bonne nuit.
+0:55.5  LS15   Ma sitting on the bed, worn out (lip-synced).
+               MA: I don't have the strength to beat you tonight, Zi. | Je n'ai pas la force de te frapper ce soir, Zi.
+               MA: Everything I had is gone. | Tout ce que j'avais est parti.
+               MA: There's no money for your lunch tomorrow. | Il n'y a pas d'argent pour ton déjeuner demain.
+               MA: So when you wake up, just get going. | Alors, quand tu te réveilles, tu pars directement.
+1:02.7  S16    Zino listens.
+1:06.0  S17    Ma turns down the lantern; Zino answers off screen.
+               ZINO: Yes, Ma. | Oui, maman.
+1:12.3  S18    Zino pulls his box from under the bed.
+1:16.3  V19    Zino on the steps drops the coins into his tin.
+1:21.3  S20    Arey at the gate.
+1:26.1  SCH1   Morning, GBHS school yard: Zino walks in with classmates.
+1:29.3  G1     Gideon (afro, camera) tells Zino about the birthday job (lip-synced).
+               GIDEON: Zino! I've got a little job. A birthday! | Zino ! J'ai un petit boulot. Un anniversaire !
+               GIDEON: But I need a little money for my camera deposit. | Mais il me faut un peu d'argent pour la caution de mon appareil photo.
+1:37.2  G2     Gideon close-up asks for the loan (lip-synced).
+               GIDEON: Can you lend me a little something? I'll pay you back after. | Tu peux me prêter un petit truc ? Je te rembourserai après.
+1:42.2  Z      Zino, silent, thinks and nods.
+1:47.5  END    End card: Tomorrow, Episode 11, Gideon's First Gig.
+1:51.5  BLK    Black.
+
+=== END OF FINAL CUT SECTION ===
+
+GRAND-CHUKUCHUKU - EPISODE 10 - "RENT AND LIGHT"
+SOURCE: Unified 60-Episode Plan v3 (series-development/scripts/Grand-Chukuchuku_Unified_60_Episode_Plan_v3.md), Episode 10. Scene material from the archived Full Shooting Script v2, Ep 06 (SSv2 6).
+STATUS: FIRST DRAFT FOR THE AUTHOR (23 Nov 2026). NOT LOCKED. Every line is P (proposed) until the author approves or rewrites it. The author's recording wins where it differs.
+NOTE: the older file "EP10_The-Long-Road_Development_Beats.md" in this folder uses the pre-v3 numbering (it is boarding-school travel, now Ep 43 "A Day Away"). It is not this episode.
+
+PLAN ENGINE (v3): Ma's pay is late, SONEL cuts the lights, and the landlord is at the door by 7 p.m. with his notebook. Turn: Zino's hidden bottle money could cover the shortfall, but offering it confesses the gambling. Cost: he chooses Ma over the secret. Hook: Ma takes the coins, says nothing, and puts the cane on the table for tomorrow.
+
+SETTING: the Fiango compound (gate, well, mango tree, Ma's front room, Zino's room two apartments away), the same evening as Episode 9.
+TIME AND LIGHT:
+- Scene 1: about 6:45 p.m., the last blue of dusk. SONEL has cut the power: every house in Fiango is dark. The only lights are kerosene lamps behind curtains and the landlord's hurricane lantern and torch.
+- Scenes 2-6: full dark, 6:50-7:15 p.m. Ma's room is lit by one kerosene lamp on her table. Faces are lit from below and from the side; no ambient "TV night" fill.
+OPENING (aerial rule, from Ep 8 up): a 3 s aerial over a blacked-out Fiango, landing on the jeopardy image: the landlord's notebook open on a small table at the compound gate, under his lantern, his finger on an unticked name. This is also the image Episode 9's "tomorrow" tag already shows, so the two must match exactly.
+
+FIRST-15-SECONDS PICK-UP (Ep 9 hook: Ma's call, the forgotten water, Zino bolts home fearing the ear):
+Zino arrives expecting the ear. Instead the night has a bigger problem: the lights are out, the landlord is at the gate, and Ma does not even mention the water. The answer to Ep 9's hook is "worse than you feared".
+
+WARDROBE:
+- Zino: still in Ep 9's football clothes (white ribbed tank, royal-blue shorts, worn canvas shoes), dusty. Faint pale scar on the right knee.
+- Ma: a wax-print teacher's dress, practical shoes; her pupils' exercise books on the table.
+- Landlord: use the exact model already produced for Episodes 1-2 (notebook, keys). Add only the hurricane lantern and a small torch.
+- Tenants: reuse the pilot's cast sheet so no one is a new face: the child at the curtain is W1's child; the bachelor is M1 (the slim man in green). Neither is Ma.
+- Arey (Scene 5, silent): his Ep 9 street clothes.
+
+CONTINUITY:
+- Ep 5 / Ep 9: carrying the well water is Zino's job, and he forgot it. He does it now, in the dark.
+- Ep 6 "Lunch Money": Zino hid coins instead of eating. The tin is where those coins went, plus his cote winnings, including today's share from Ep 9 (still in his fist when the episode opens).
+- Ep 1: a child told the landlord "my mami nor deh". The landlord has learned since: in a power cut, a burning lamp shows who is home.
+- Ep 9: Ma has marched Zino home by the ear before. Tonight she does not touch him. That is the threat.
+- Ma speaks English at home. The landlord and tenants speak Pidgin.
+- The landlord is pressure, not a villain: he is collecting the compound's light money because SONEL has cut the compound's meter. No shouting, no violence.
+RUNTIME TARGET: 1:50 of story, then 1 s of black, a tomorrow tag of up to 3 s and the end card, all inside 2:00.
+SUBTITLES: French burned in, low on screen (rule from Ep 9). English uploaded as a selectable file.
+
+----------------------------------------------------------------
+SCENE 1 - LIGHT DON QUENCH (0:00-0:14)  [COLD OPEN + PICK-UP]
+6:45 p.m., power cut. The 3 s aerial drops through a dark Fiango and lands on the notebook at the gate under the lantern. A column of names; most are ticked. One is not.
+Zino skids in through the gate, coins in his fist, out of breath. The landlord's torch catches him full in the face.
+LANDLORD: Small Zino! Light don quench. Tell your mami: seven o'clock, I dey for her door.
+Zino closes his fist tighter and goes in.
+SOUND: crickets, a generator far away, no radios (no power), the lantern's hiss.
+
+SCENE 2 - THE WATER CAN WAIT (0:14-0:32)
+Ma's front room. One kerosene lamp. Ma sits at her table with her pupils' exercise books and an open brown salary envelope, empty. A small pile of notes and coins she has already counted twice.
+Zino stops in the doorway, braced for the ear.
+MA: You heard me call.
+ZINO: I'm going for the water now, Ma. I'm sorry.
+MA: The water can wait.
+She turns the empty envelope over. Nothing falls out.
+MA: The salary didn't come. Again.
+INSERT: Zino's fist, tightening on his coins.
+MA: Go and carry the water.
+
+SCENE 3 - LAMPS DON'T LIE (0:32-0:55)
+The compound in the dark. Zino carries two buckets from the well, one in each hand (Ep 5 routine). Lamps glow behind curtains. Tenants step out to the gate one by one to pay.
+At one door, W1's child calls toward the gate:
+CHILD: My mami nor deh!
+The landlord does not look up. He swings his torch onto the curtain, where a lamp is burning.
+LANDLORD: Your mami lamp dey burn. Lamp no dey lie.
+The curtain twitches. W1 comes out with her money.
+M1, the bachelor, pays at the gate, sour:
+BACHELOR: Na who remain? We go siddon for dark reach when?
+LANDLORD: Na only Madam Teacher remain. One thousand five hundred, light money. SONEL no go put light back until the money complete.
+Neighbours' heads turn toward Ma's lit window.
+Zino stops dead. Water slops over the bucket rim.
+INSERT (memory, 1 s): under his mattress, a dented tomato-paste tin, heavy with coins.
+
+SCENE 4 - MONTH END (0:55-1:12)  [THE TURN]
+7:00 p.m. The landlord comes to Ma's door with notebook and lantern. Zino watches from the dark corner of the yard, buckets at his feet.
+Ma holds out what she has.
+MA: This is what I have. The rest at month end, when the salary comes.
+LANDLORD: Madam, last month you talk "month end". SONEL no sabi month end.
+He sits on her step, licks his thumb and begins to count the whole night's money aloud. The count is the clock.
+LANDLORD (counting): Five hundred... one thousand...
+LANDLORD: When I finish count, I close this book. Any name weh no tick, I give SONEL tomorrow.
+Zino's hand finds today's coins in his pocket. Not enough alone. With the tin, it is enough.
+FLASH (0.5 s each): Ma's hand on his ear (Ep 9 memory). The neighbours' faces turned to Ma's window.
+The turn: the only way to save Ma's name is to show her the secret.
+
+SCENE 5 - THE TIN (1:12-1:36)
+Zino sets the buckets down and runs two apartments to his room. The landlord's count carries over as a sound bridge: "...six thousand... seven thousand..."
+Under the mattress: the tin. He tips today's coins in on top and runs back.
+At Ma's step the landlord's thumb reaches the last notes. He lifts the notebook to close it.
+LANDLORD: ...and Madam Teacher-
+Zino sets the tin down hard on the open notebook. Coins spill across the page: many small coins, far more than one lunch.
+ZINO: Count am. E go complete.
+The landlord counts fast, ticks Ma's name, and looks from the coins to Ma.
+LANDLORD: Madam, your pikin get money pass you.
+Ma says nothing. The landlord leaves. His lantern swings toward the gate and, for one second, lights AREY at the fence; he has seen everything. Arey mimes a bottle falling over, grins, and is gone into the dark. (Silent. Optional whispered line for the author to decide: "Bottle money.")
+
+SCENE 6 - FOR TOMORROW (1:36-1:50)  [HOOK]
+Ma's room. The lamp. A few coins remain in the tin. Ma tips them into her empty salary envelope without looking at him.
+ZINO: Ma, I can explain-
+Ma reaches behind the door, takes down the cane, and lays it across Zino's school uniform, folded on the chair for the morning.
+She blows out the lamp.
+Hold on the sound of the cane settling and the wick's last hiss over 1 s of black.
+TOMORROW TAG (inside the 2:00): one unexplained image from Episode 11's first locked board frame. DEPENDENCY: Episode 11 must be boarded before Episode 10 is packaged.
+END CARD: EPISODE 11 - GIDEON'S FIRST GIG
+
+----------------------------------------------------------------
+LINES TO RECORD (16, all in one file as usual):
+ 1 LANDLORD   Small Zino! Light don quench. Tell your mami: seven o'clock, I dey for her door.
+ 2 MA         You heard me call.   (flat; not a question)
+ 3 ZINO       I'm going for the water now, Ma. I'm sorry.
+ 4 MA         The water can wait.
+ 5 MA         The salary didn't come. Again.   (half to herself)
+ 6 MA         Go and carry the water.
+ 7 CHILD      My mami nor deh!   (W1's child, calling toward the gate)
+ 8 LANDLORD   Your mami lamp dey burn. Lamp no dey lie.   (calm, not looking up)
+ 9 BACHELOR   Na who remain? We go siddon for dark reach when?
+10 LANDLORD   Na only Madam Teacher remain. One thousand five hundred, light money. SONEL no go put light back until the money complete.
+11 MA         This is what I have. The rest at month end, when the salary comes.
+12 LANDLORD   Madam, last month you talk "month end". SONEL no sabi month end.
+13 LANDLORD   (counting) Five hundred... one thousand... [continue the count to the end for the sound bridge: six thousand... seven thousand...]
+14 LANDLORD   When I finish count, I close this book. Any name weh no tick, I give SONEL tomorrow.
+15 ZINO       Count am. E go complete.
+16 LANDLORD   Madam, your pikin get money pass you.
+Plus: LANDLORD "...and Madam Teacher-" (cut off); ZINO "Ma, I can explain-" (cut off by the lamp); optional AREY whisper "Bottle money."; breaths, the counting bed, crickets.
+
+SUBTITLES (French is burned in; English is uploaded as a file):
+ #  | ENGLISH                                                                     | FRANCAIS (burned in)
+ 1  | Little Zino! The power's gone. Tell your mum: seven o'clock, I'll be at her door. | Petit Zino ! Le courant est coupé. Dis à ta maman : sept heures, je serai à sa porte.
+ 2  | You heard me call.                                                          | Tu m'as entendue t'appeler.
+ 3  | I'm going for the water now, Ma. I'm sorry.                                 | Je vais chercher l'eau maintenant, maman. Pardon.
+ 4  | The water can wait.                                                         | L'eau peut attendre.
+ 5  | The salary didn't come. Again.                                              | Le salaire n'est pas arrivé. Encore.
+ 6  | Go and carry the water.                                                     | Va porter l'eau.
+ 7  | My mum isn't here!                                                          | Ma maman n'est pas là !
+ 8  | Your mum's lamp is burning. A lamp doesn't lie.                             | La lampe de ta maman est allumée. Une lampe ne ment pas.
+ 9  | Who's left? How long do we sit in the dark?                                 | Qui reste ? On va rester dans le noir jusqu'à quand ?
+ 10 | Only Madam Teacher is left. One thousand five hundred, light money. SONEL won't turn the power back on until it's all paid. | Il ne reste que Madame l'Institutrice. Mille cinq cents, l'argent de la lumière. La SONEL ne rétablira pas le courant tant que tout n'est pas payé.
+ 11 | This is what I have. The rest at month end, when the salary comes.          | Voici ce que j'ai. Le reste à la fin du mois, quand le salaire arrivera.
+ 12 | Madam, last month you said "month end". SONEL doesn't know "month end".     | Madame, le mois dernier vous avez dit « fin du mois ». La SONEL ne connaît pas la fin du mois.
+ 13 | Five hundred... one thousand...                                             | Cinq cents... mille...
+ 14 | When I finish counting, I close this book. Any name not ticked goes to SONEL tomorrow. | Quand j'ai fini de compter, je ferme ce cahier. Tout nom non coché, je le donne à la SONEL demain.
+ 15 | Count it. It'll be enough.                                                  | Comptez. Ça suffira.
+ 16 | Madam, your child has more money than you.                                  | Madame, votre enfant a plus d'argent que vous.
+GLOSSARY: "light don quench" = the power is off; "siddon" = sit; "sabi" = know; "pikin" = child; "Madam Teacher" = how the compound addresses Ma; SONEL = the national electricity company in 1999.
+
+----------------------------------------------------------------
+THRILL 9.5 CHECK (target; scored again at the script gate and after the recording):
+1. Cold open (1.0): 3 s aerial over a blacked-out Fiango landing on the notebook with one unticked name. It matches Ep 9's tag. Met.
+2. Stake on screen (1.5): the tin of coins, and Ma's trust. Ma's name in the notebook is the second stake. Met.
+3. Named opposition (1.0): the landlord, plus a clock with a face: his own counting voice. Met.
+4. Visible clock in the last 30 s (1.5): the landlord counting the night's money aloud; when the count ends he closes the book. The choice (the tin) lands at about 1:28, inside the last 30 s of story. Met.
+5. Turn between 0:55 and 1:10 (1.5): Ma's month-end promise fails, and the shortfall the landlord names is exactly what Zino's secret could cover. The solution is the thing he must not reveal. Met.
+6. Cost carried forward (1.0): the stash is gone, Ma knows about the bottle and the skipped lunches, the cane waits for the morning, and Arey has seen Zino lose his money. Met.
+7. Season loop advanced (1.0): E. Zino's bottle bank is wiped out and Ma now knows, so his next stake must be something else (Ep 14 "a week of lunches"), and Arey has watched it happen. Advanced, not only mentioned. Met.
+8. Hook in the last 10 s (1.0): the cane laid across his school uniform, the lamp blown out. Episode 11's first 15 s should answer or worsen it (see note below). Met, pending Ep 11.
+
+REPEATED-ENGINE PENALTY CHECK (Ep 1 used "the landlord knocking door by door"):
+- Higher stakes: the whole compound sits in the dark because of Ma's shortfall alone, and the only cure is Zino's secret.
+- The landlord has learned: the "my mami nor deh" trick from Ep 1 fails because a lamp shows who is home, and Ma's "month end" from last month no longer works.
+So the penalty should not apply. The author decides at the script gate.
+
+QUESTIONS FOR THE AUTHOR (nothing here is locked):
+1. Amounts: 1,500 CFA light shortfall and the tin's contents are placeholders. Set real or plausible figures; the tin must look like more than one lunch.
+2. The landlord at the gate first, then at Ma's door at seven: is that right, or should he only come door to door?
+3. SONEL cutting the whole compound's meter until the light money is complete: is that how your compound worked?
+4. Ma's late salary line: keep "Again"?
+5. The cane: the plan says the cane goes on the table. This draft lays it across his folded school uniform so "for tomorrow" reads without a word. Keep or change?
+6. Arey at the fence: keep him silent, or add "Bottle money."?
+7. Episode 11 pick-up suggestion: open on the morning, the cane still on the uniform, and Zino dressing around it; then Gideon at the gate asking him to help raise a camera deposit he no longer has.

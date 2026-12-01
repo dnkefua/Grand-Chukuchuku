@@ -1,0 +1,18 @@
+{
+ "episode": "Episode 10 - Rent and Light",
+ "master": "/home/claude/e10/build/clean.mp4",
+ "work": "/home/claude/tt/ep10",
+ "camera": "ep10_camera.json",
+ "cues": "ep10_cues.json",
+ "subtitles": {
+  "srt": "/home/claude/e10/build/ep10.en.srt",
+  "fr_srt": "/home/claude/e10/build/ep10.fr.srt"
+ },
+ "title": {
+  "line1": "GRAND CHUCKUCHUCKU",
+  "line2": "Episode 10 · Rent and Light",
+  "start": 0.3,
+  "end": 2.9
+ },
+ "output": "/home/claude/tt/ep10/Grand Chuckuchucku - Episode 10 - Rent and Light - TikTok.mp4"
+}

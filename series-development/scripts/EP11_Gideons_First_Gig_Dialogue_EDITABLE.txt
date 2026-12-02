@@ -1,0 +1,132 @@
+GRAND-CHUKUCHUKU - EPISODE 11 - "GIDEON'S FIRST GIG"
+SOURCE: Unified 60-Episode Plan v3, Episode 11. Scene material from the archived Full Shooting Script v2, Ep 07 and Ep 17 (SSv2 7 + 17).
+STATUS: FIRST DRAFT FOR THE AUTHOR (2 Dec 2026). NOT LOCKED.
+AUTHOR DECISIONS (2 Dec): the borrowed studio camera with a flash (Gideon's own small camera has no flash); deposit 450 CFA, Zino's whole tin; the studio man is PHOTO NDI (his studio is at the junction); the client is MAMI BRENDA, mother of the birthday child BRENDA; the hook stays as drafted (the girl has no lines, the whistle-blower is never seen, no Luc). Every line is P (proposed) until the author approves or rewrites it. The author's recording wins.
+PROTOCOL: series-development/PRODUCTION_PROTOCOL.md v1. Prep sheet: EP11_PREP.md (cast and location locks, rule-book risks, open questions).
+
+PLAN ENGINE (v3): a birthday camera job on a borrowed camera with a deposit.
+- Clock: one roll of film (24 snaps; the frame counter is on screen).
+- Turn: Mami Brenda walks away mid-shoot; Zino's mouth wins her back.
+- Cost: the roll runs out before the cake shot.
+- Hook (loop A): the girl from Ep 8 is at the party but won't be in any photo. A whistle at the gate, and she runs.
+
+PICK-UP FROM EP 10: Ep 10 ended with Gideon asking Zino for a loan and Zino nodding. Ep 11 opens with the answer, at its cost: Zino's whole tin goes on the studio counter.
+DAY: Saturday. NO school uniforms anywhere.
+WARDROBE: Zino in his party best (burgundy tee, charcoal trousers). Gideon in his forest-green polo and dark-brown trousers. The girl from Ep 8 in party clothes.
+SETTING: S1, a photo studio in Kumba town (new). S2-S6, a birthday party in a family compound in town (new; not Fiango's compound).
+RUNTIME TARGET: 1:50 of story, then 1 s of black, a tomorrow tag of up to 3 s and the end card, all inside 2:00.
+SUBTITLES: French burned in, low on screen. English uploaded as a selectable file.
+
+----------------------------------------------------------------
+SCENE 1 - THE DEPOSIT (0:00-0:20)  [COLD OPEN + PICK-UP]
+A 3 s aerial over Kumba town on a Saturday morning lands on the jeopardy image: a small tin tipped out on a glass counter, every coin Zino has.
+Photo Ndi counts the coins with one finger, sliding them into his palm.
+PHOTO NDI: ...four hundred... four hundred and fifty. Deposit complete.
+He hands Gideon the big camera with a flash, then holds up ONE roll of film before he lets go of it.
+PHOTO NDI: One roll. Twenty-four snap. You spoil my camera, your papa go pay.
+Outside the studio door. Zino turns the empty tin over: nothing falls out.
+GIDEON (low): I go pay you Monday. Plus interest.
+ZINO: Na my whole tin dat, Giddy. Snap am well.
+
+SCENE 2 - THE GATE (0:20-0:40)
+The party compound: balloons tied to the gate, plastic chairs, children everywhere, music from a cassette player. MAMI BRENDA, the birthday child's mother, in a festive gown and head-tie, looks Gideon up and down.
+MAMI BRENDA: Na you be the photographer? You small oh.
+GIDEON (barely audible): Yes, Madam...
+Zino steps in front, all smile.
+ZINO: Madam, small pepper e hot pass big one! He go snap your pikin like Hollywood star.
+MAMI BRENDA: Hmm. Start. I dey watch you.
+INSERT: the camera's frame counter window: 1.
+
+SCENE 3 - TOO QUIET (0:40-0:58)
+Gideon shoots slowly and carefully. The children won't stand still. The counter climbs: 4... 9... 15.
+In the crowd, the GIRL FROM EP 8 turns her face away each time the lens swings toward her. Nobody remarks on it yet.
+GIDEON (quietly): Everybody... look here... please...
+Nobody looks.
+
+SCENE 4 - THE TURN (0:58-1:12)
+Mami Brenda claps once, loud.
+MAMI BRENDA: This one no sabi talk! Somebody go call Photo Ndi for junction!
+She walks off toward the gate. Gideon freezes. Zino jumps up onto a bench behind the camera, out of the shot.
+ZINO: Birthday pikin! Who go chop the biggest piece of cake? Shout "CAKE!"
+KIDS (all): CAKE!
+Every child faces the lens at once. Gideon snaps. Mami Brenda stops at the gate, turns, sees the children laughing for the camera, and comes back.
+MAMI BRENDA: ...Okay. Continue.
+
+SCENE 5 - THE CLOCK (1:12-1:32)
+Gideon shoots fast now, and well. The counter: 20... 21... 22... 23.
+The cake comes out, candles lit. Gideon lifts the camera: 24, click. He winds the lever. It won't move. End of roll.
+GIDEON (whisper, to Zino): Roll don finish.
+ZINO (whisper): The cake never even reach!
+MAMI BRENDA: Snap my pikin with the cake! Now now!
+Gideon raises the empty camera and presses the shutter anyway: a dry click, no flash. Zino sees it. Mami Brenda doesn't.
+
+SCENE 6 - HOOK (1:32-1:48)
+As the singing starts, Zino glances at the edge of the crowd: the girl from Ep 8, alone, holding a paper cup, watching the gate.
+Two sharp whistle blasts from outside the gate.
+She drops the cup and runs out the back way between the houses. The gate swings; nobody is visible there.
+GIDEON: Weh... that girl no enter even one picture.
+ZINO (staring at the gate): Who blow that whistle?
+1 s of black.
+TOMORROW TAG (up to 3 s): Ep 12's first frame. END CARD: TOMORROW / EPISODE 12 / LUC'S ONE MINUTE
+
+----------------------------------------------------------------
+LINES TO RECORD (18). Record in a normal speaking voice (VOICE_SPEC best practice):
+ #  | SPEAKER      | LINE
+ 1  | PHOTO NDI   | ...four hundred... four hundred and fifty. Deposit complete.
+ 2  | PHOTO NDI   | One roll. Twenty-four snap. You spoil my camera, your papa go pay.
+ 3  | GIDEON       | I go pay you Monday. Plus interest.
+ 4  | ZINO         | Na my whole tin dat, Giddy. Snap am well.
+ 5  | MAMI BRENDA  | Na you be the photographer? You small oh.
+ 6  | GIDEON       | Yes, Madam...   (barely audible)
+ 7  | ZINO         | Madam, small pepper e hot pass big one! He go snap your pikin like Hollywood star.
+ 8  | MAMI BRENDA  | Hmm. Start. I dey watch you.
+ 9  | GIDEON       | Everybody... look here... please...   (quiet)
+ 10 | MAMI BRENDA  | This one no sabi talk! Somebody go call Photo Ndi for junction!
+ 11 | ZINO         | Birthday pikin! Who go chop the biggest piece of cake? Shout "CAKE!"
+ 12 | KIDS         | CAKE!   (crowd; author plus layered takes)
+ 13 | MAMI BRENDA  | ...Okay. Continue.
+ 14 | GIDEON       | Roll don finish.   (whisper)
+ 15 | ZINO         | The cake never even reach!   (whisper)
+ 16 | MAMI BRENDA  | Snap my pikin with the cake! Now now!
+ 17 | GIDEON       | Weh... that girl no enter even one picture.
+ 18 | ZINO         | Who blow that whistle?
+(18 lines: Zino 5, Gideon 5, Mami Brenda 5, Photo Ndi 2, Kids 1. The girl has none.)
+
+TRANSLATIONS (subtitles; final text follows the recording)
+ #  | ENGLISH                                                              | FRANÇAIS
+ 1  | ...four hundred... four hundred and fifty. Deposit complete.         | ...quatre cents... quatre cent cinquante. La caution est complète.
+ 2  | One roll. Twenty-four shots. If you break my camera, your dad pays.  | Une pellicule. Vingt-quatre photos. Si tu casses mon appareil, ton papa paie.
+ 3  | I'll pay you back Monday. With interest.                             | Je te rembourse lundi. Avec les intérêts.
+ 4  | That's my whole tin, Giddy. Shoot it well.                           | C'est toute ma boîte, Giddy. Prends de belles photos.
+ 5  | You're the photographer? You're small, oh.                           | C'est toi le photographe ? Tu es petit, hein.
+ 6  | Yes, Madam...                                                        | Oui, Madame...
+ 7  | Madam, small pepper is hotter than big pepper! He'll shoot your child like a Hollywood star. | Madame, le petit piment est plus fort que le gros ! Il va photographier votre enfant comme une star d'Hollywood.
+ 8  | Hmm. Start. I'm watching you.                                        | Hmm. Commence. Je te surveille.
+ 9  | Everybody... look here... please...                                  | Tout le monde... regardez ici... s'il vous plaît...
+ 10 | This one can't talk! Somebody go and call Photo Ndi from the junction! | Celui-là ne sait pas parler ! Allez chercher Photo Ndi au carrefour !
+ 11 | Birthday child! Who's going to eat the biggest piece of cake? Shout "CAKE!" | L'enfant de l'anniversaire ! Qui va manger le plus gros morceau de gâteau ? Criez « GÂTEAU ! »
+ 12 | CAKE!                                                                | GÂTEAU !
+ 13 | ...Okay. Carry on.                                                   | ...D'accord. Continue.
+ 14 | The roll is finished.                                                | La pellicule est finie.
+ 15 | The cake hasn't even come out!                                       | Le gâteau n'est même pas encore arrivé !
+ 16 | Take my child with the cake! Right now!                              | Prends mon enfant avec le gâteau ! Tout de suite !
+ 17 | Wow... that girl wasn't in a single picture.                         | Ouah... cette fille n'est sur aucune photo.
+ 18 | Who blew that whistle?                                               | Qui a sifflé ?
+GLOSSARY: "small pepper e hot pass" = small but strong; "pikin" = child; "sabi" = know how; "now now" = right now; "for junction" = at the junction.
+
+----------------------------------------------------------------
+THRILL 9.5 CHECK (target; scored again after the recording)
+1. Cold open (1.0): a 3 s aerial over Kumba town, landing on Zino's tin tipped out on the counter (his whole savings). Met.
+2. Stake on screen (1.5): Zino's coins, the studio camera ("your papa go pay") and Gideon's first paid job. Met.
+3. Named opposition (1.0): Mami Brenda ("I dey watch you") and a clock with a face, the frame counter. Met.
+4. Visible clock in the last 30 s (1.5): the counter, 20-23, then 24 as the cake arrives. The choice (to fake the cake shot) lands at about 1:28. Met.
+5. Turn between 0:55 and 1:10 (1.5): at 0:58 Mami Brenda walks out to fetch another photographer; Zino's "CAKE!" wins her back. Met.
+6. Cost carried forward (1.0): Zino's tin is empty; there is no cake photo, so the money is at risk; and Gideon faked a shot. Met.
+7. Season loop advanced (1.0): loop A. The girl avoids every lens; the whistle; she runs. It advances the mystery (sets up Ep 13's missing negative) without revealing her father. Met.
+8. Hook in the last 10 s (1.0): "Who blow that whistle?" over the swinging gate. Met.
+REPEATED-ENGINE PENALTY: none. First gig episode, and a new clock (the film roll).
+
+SHOT PLAN NOTES (for Gate 3)
+- Lip-sync shots (medium close-up or tighter, speaker facing the camera): Photo Ndi (1, 2), Gideon (3, 6, 9, 14, 17), Zino (4, 7, 11, 15, 18), Mami Brenda (5, 8, 10, 13, 16).
+- The girl has no lines and no lip-sync. She is seen only in a crowd medium shot and then running. Never a long beauty close-up.
+- Gideon holds the studio camera in every party shot (R7). Zino is never seen holding it.

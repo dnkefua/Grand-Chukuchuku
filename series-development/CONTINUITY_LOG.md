@@ -181,3 +181,14 @@ These later recollections override conflicting proposed script action and physic
 
 - The Pilot to Episode 8 keep their current subtitles.
 - Tools: `tools/tiktok_vertical` (`subtitles.fr_srt`) and `tools/subtitles/burn_french_youtube.py`.
+
+
+## 2 Dec 2026: Production Protocol v1 adopted
+
+- Every episode from Episode 11 on follows [PRODUCTION_PROTOCOL.md](PRODUCTION_PROTOCOL.md).
+  - It consolidates the standing rules into the rule book (R1–R31).
+  - It adds a character and location lock registry and ten gates (G0–G9) with checklists.
+  - It adds tested tool recipes and an Episode 10 error log.
+- **C — Gideon owns the camera.** Big round curly afro, W-shaped hairline, tooth gap. Zino has a short curly top and a clean fade, and carries the brown satchel. Ep 10 swapped them once; the swapped Flow frames are listed in the protocol as never to be reused.
+- **C — lip-sync.** A line goes only over its speaker's face, at a medium close-up or tighter.
+- **C — object behaviour.** Water buckets are heavy and carried low. Coins are never flashed at the camera.

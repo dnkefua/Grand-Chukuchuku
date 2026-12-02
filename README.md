@@ -2,6 +2,8 @@
 
 An autobiographical animated thriller based on the life of Nkeh Nkengzincho, known as Zino: Fiango, education in America, deportation, and rebuilding in Dubai.
 
+> **Production protocol (mandatory, from Episode 11):** every agent and editor follows [`series-development/PRODUCTION_PROTOCOL.md`](series-development/PRODUCTION_PROTOCOL.md): the rule book, the character and location locks, and the ten production gates.
+
 ## GBHS Kumba campus
 
 [Campus visual pack — 11-page PDF](series-development/school-campus/GBHS_Kumba_Campus_Visual_Pack.pdf) · [Download six PNG views, plans and sources](series-development/Grand-Chukuchuku_GBHS_Kumba_Campus_Package_v1.zip) · [View individual images](series-development/school-campus/README.md)
